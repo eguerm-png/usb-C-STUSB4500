@@ -5544,6 +5544,17 @@
 				)
 			)
 		)
+		(property "CatNo" ""
+			(at 241.3 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dd8f5fd7-d2be-4e48-890d-e0e942e15873")
 		)
@@ -5565,7 +5576,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -5769,6 +5780,17 @@
 				)
 			)
 		)
+		(property "CatNo" ""
+			(at 255.27 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "73a27647-bff3-48ee-ae93-cc0fea3b3f30")
 		)
@@ -5870,6 +5892,17 @@
 				)
 			)
 		)
+		(property "CatNo" ""
+			(at 104.14 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "21ae45a2-240d-47d7-b38f-fcb224de1367")
 		)
@@ -5891,7 +5924,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -6095,6 +6128,17 @@
 				)
 			)
 		)
+		(property "CatNo" ""
+			(at 55.88 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "750dc32a-bc10-4328-b43a-9a3953fb3a73")
 		)
@@ -6113,10 +6157,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "53c91d5b-94fd-4e60-8529-610a8aebe69e")
 		(property "Reference" "A1"
@@ -6165,6 +6209,17 @@
 			)
 		)
 		(property "Description" "Arduino Nano v3.x"
+			(at 87.63 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CatNo" ""
 			(at 87.63 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -6506,6 +6561,17 @@
 				)
 			)
 		)
+		(property "CatNo" ""
+			(at 144.78 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "184a4ff6-9044-4517-bdbd-58f3f58742ce")
 		)
@@ -6749,6 +6815,17 @@
 				)
 			)
 		)
+		(property "CatNo" ""
+			(at 54.61 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "A5"
 			(uuid "a4d91a80-60c9-4b52-966f-fa57a85988c4")
 		)
@@ -6936,6 +7013,17 @@
 			)
 		)
 		(property "MfgNo" "RC0603FR-074K7L"
+			(at 123.19 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CatNo" ""
 			(at 123.19 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7269,6 +7357,17 @@
 				)
 			)
 		)
+		(property "CatNo" ""
+			(at 210.82 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2e93951e-e181-4711-a80b-1008e27569ea")
 		)
@@ -7290,7 +7389,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -7483,6 +7582,17 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
+			(at 120.65 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CatNo" ""
 			(at 120.65 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -7738,6 +7848,17 @@
 				)
 			)
 		)
+		(property "CatNo" ""
+			(at 132.08 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "84697e89-64d7-4919-8f6a-14b6bc0db55a")
 		)
@@ -7762,7 +7883,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -7956,6 +8077,17 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
+			(at 110.49 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CatNo" ""
 			(at 110.49 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -8210,6 +8342,17 @@
 				)
 			)
 		)
+		(property "CatNo" ""
+			(at 187.96 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb016a6e-b96f-4f88-9661-94754e6a72ca")
 		)
@@ -8231,7 +8374,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -8425,6 +8568,17 @@
 			)
 		)
 		(property "SnapEDA_Link" ""
+			(at 194.31 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CatNo" ""
 			(at 194.31 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -8747,6 +8901,17 @@
 			)
 		)
 		(property "DigiKey" "541-100KHCT-ND"
+			(at 234.95 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CatNo" ""
 			(at 234.95 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -9081,6 +9246,17 @@
 				)
 			)
 		)
+		(property "CatNo" ""
+			(at 229.87 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e0283165-0016-496f-a5e5-60fcf0aecf74")
 		)
@@ -9324,6 +9500,17 @@
 			)
 		)
 		(property "DigiKey" "497-18060-1-ND"
+			(at 186.69 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CatNo" ""
 			(at 186.69 127 0)
 			(hide yes)
 			(show_name no)
@@ -9884,6 +10071,17 @@
 				)
 			)
 		)
+		(property "CatNo" ""
+			(at 262.89 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2607c5dc-f8bf-4edc-aa42-49fe5ae316b1")
 		)
@@ -10131,6 +10329,17 @@
 				)
 			)
 		)
+		(property "CatNo" ""
+			(at 224.79 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b89b9567-e229-4cec-898e-73771c216068")
 		)
@@ -10313,6 +10522,17 @@
 				)
 			)
 		)
+		(property "CatNo" ""
+			(at 113.03 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4393e049-981f-4397-af3f-dfa69274abc7")
 		)
@@ -10405,6 +10625,17 @@
 			)
 		)
 		(property "MfgNo" "STL6P3LLH6"
+			(at 195.58 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CatNo" ""
 			(at 195.58 50.8 90)
 			(hide yes)
 			(show_name no)
@@ -10512,6 +10743,17 @@
 			)
 		)
 		(property "MfgNo" "CRCW060310K0FKEA"
+			(at 54.61 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CatNo" ""
 			(at 54.61 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -10845,6 +11087,17 @@
 				)
 			)
 		)
+		(property "CatNo" ""
+			(at 200.66 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e7131ec5-159a-42cd-8466-231932e5f19f")
 		)
@@ -11079,6 +11332,17 @@
 			)
 		)
 		(property "MfgNo" "C0603C104K5RACTU"
+			(at 171.45 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CatNo" ""
 			(at 171.45 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -11334,6 +11598,17 @@
 				)
 			)
 		)
+		(property "CatNo" ""
+			(at 171.45 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "caf47b84-12a0-4c76-a492-dbbb8c6999e6")
 		)
@@ -11570,6 +11845,17 @@
 			)
 		)
 		(property "MfgNo" "C2220C475M1R2C7186"
+			(at 29.21 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CatNo" ""
 			(at 29.21 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -11849,6 +12135,17 @@
 				)
 			)
 		)
+		(property "CatNo" ""
+			(at 88.9 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7fd50406-d6cc-4667-b764-bf9f74070c00")
 		)
@@ -12096,6 +12393,17 @@
 				)
 			)
 		)
+		(property "CatNo" ""
+			(at 187.96 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cdb0c289-0162-42b4-9ff5-60490220cc2f")
 		)
@@ -12190,6 +12498,17 @@
 			)
 		)
 		(property "MfgNo" "RC0603FR-073K3L"
+			(at 218.44 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CatNo" ""
 			(at 218.44 66.04 0)
 			(hide yes)
 			(show_name no)
