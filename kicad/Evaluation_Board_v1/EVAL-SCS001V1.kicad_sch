@@ -2386,6 +2386,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Power_Protection:ESDA5V3L"
 			(pin_names
 				(hide yes)
@@ -3851,6 +3974,12 @@
 		(uuid "37096811-b34c-4d01-942d-76ef80f9cdd6")
 	)
 	(junction
+		(at 44.45 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3a0d2612-c602-4f96-9673-c88b43accab3")
+	)
+	(junction
 		(at 113.03 153.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3947,6 +4076,12 @@
 		(uuid "a38b2eec-1de0-41f9-b1db-f392054284b6")
 	)
 	(junction
+		(at 44.45 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a44f6a79-53ac-49ca-acb1-9a4a633a8a0c")
+	)
+	(junction
 		(at 187.96 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3993,6 +4128,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c9c85a7a-01fa-4157-8291-c1ab0775800c")
+	)
+	(junction
+		(at 44.45 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cd5246da-ebca-4e96-8985-8b9671062cf3")
 	)
 	(junction
 		(at 55.88 48.26)
@@ -4043,6 +4184,16 @@
 			(type default)
 		)
 		(uuid "006c32a1-6339-4400-b7dc-3897e052f101")
+	)
+	(wire
+		(pts
+			(xy 17.78 151.13) (xy 44.45 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01d74ddb-ad55-4c70-89af-f8acd55e8047")
 	)
 	(wire
 		(pts
@@ -4166,6 +4317,16 @@
 	)
 	(wire
 		(pts
+			(xy 44.45 140.97) (xy 44.45 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d175707-c340-40ec-8576-e0bc2cd23758")
+	)
+	(wire
+		(pts
 			(xy 110.49 116.84) (xy 120.65 116.84)
 		)
 		(stroke
@@ -4216,6 +4377,16 @@
 	)
 	(wire
 		(pts
+			(xy 17.78 160.02) (xy 44.45 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2229c27d-907a-47b4-979e-f9cc7c19e6f7")
+	)
+	(wire
+		(pts
 			(xy 241.3 48.26) (xy 255.27 48.26)
 		)
 		(stroke
@@ -4253,6 +4424,16 @@
 			(type default)
 		)
 		(uuid "2ccabf5d-b352-4e03-8414-6aa4629e4287")
+	)
+	(wire
+		(pts
+			(xy 17.78 168.91) (xy 44.45 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2eeb05da-70a1-4d88-a188-b06ece282d45")
 	)
 	(wire
 		(pts
@@ -4586,6 +4767,16 @@
 	)
 	(wire
 		(pts
+			(xy 44.45 151.13) (xy 44.45 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "647bd0b4-37a6-419f-9744-37d2954817f3")
+	)
+	(wire
+		(pts
 			(xy 55.88 93.98) (xy 55.88 97.79)
 		)
 		(stroke
@@ -4623,6 +4814,16 @@
 			(type default)
 		)
 		(uuid "7877e9fa-6b50-4b0d-94e2-a9c765aa2cf3")
+	)
+	(wire
+		(pts
+			(xy 44.45 160.02) (xy 44.45 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79fbd75d-0596-4799-bc99-879501b8f06a")
 	)
 	(wire
 		(pts
@@ -5166,6 +5367,16 @@
 	)
 	(wire
 		(pts
+			(xy 17.78 140.97) (xy 44.45 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3c5e0c5-944b-4c07-aa0b-a65c35e7b4d2")
+	)
+	(wire
+		(pts
 			(xy 144.78 129.54) (xy 144.78 67.31)
 		)
 		(stroke
@@ -5213,6 +5424,16 @@
 			(type default)
 		)
 		(uuid "de3267d8-84a4-4a7d-8786-ef7a6ef998f1")
+	)
+	(wire
+		(pts
+			(xy 44.45 168.91) (xy 44.45 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df2b557f-2baa-4fe1-9d16-cd031ad1f08f")
 	)
 	(wire
 		(pts
@@ -5373,46 +5594,6 @@
 			(type default)
 		)
 		(uuid "ff5a47db-4520-440e-9855-23117b7d4fe9")
-	)
-	(label "Vsnk Test"
-		(at 256.54 39.37 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "119ca1e2-9c9f-41de-981f-4c876c9b1423")
-	)
-	(label "CC1 Test"
-		(at 110.49 102.87 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7b89bced-51cf-45cb-98d9-a2313adbd520")
-	)
-	(label "CC2 Test"
-		(at 111.76 128.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a301960e-2dce-40d3-ad35-9420ad840a2f")
-	)
-	(label "Vbus Test"
-		(at 57.15 40.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bffcd6f3-b9b3-45b3-b32f-91fcac132336")
 	)
 	(label "VBUS"
 		(at 100.33 48.26 0)
@@ -5793,6 +5974,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 44.45 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "13362348-be08-4d13-bd54-8b6452837c36")
+		(property "Reference" "#PWR03"
+			(at 44.45 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 44.45 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 44.45 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 44.45 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c82c440-cee3-4653-a344-ea718903dc77")
+		)
+		(instances
+			(project "EVAL-SCS001V1"
+				(path "/cc1f831b-8f89-4c01-ad4b-13a86b2cf79d"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint_Small")
 		(at 255.27 41.91 0)
 		(unit 1)
@@ -6020,6 +6279,85 @@
 			(project "EVAL-SCS001V1"
 				(path "/cc1f831b-8f89-4c01-ad4b-13a86b2cf79d"
 					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 17.78 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2443c305-3183-4189-98b3-bc35676d7df3")
+		(property "Reference" "H2"
+			(at 20.32 146.0499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 20.32 148.5899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3mm_Pad"
+			(at 17.78 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 17.78 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a077c772-8505-45ee-987f-f22dc2098d27")
+		)
+		(instances
+			(project "EVAL-SCS001V1"
+				(path "/cc1f831b-8f89-4c01-ad4b-13a86b2cf79d"
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -6368,6 +6706,85 @@
 			(project "EVAL-SCS001V1"
 				(path "/cc1f831b-8f89-4c01-ad4b-13a86b2cf79d"
 					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 17.78 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "498634b4-e210-48b2-8e5b-8b9c18cdb6a4")
+		(property "Reference" "H3"
+			(at 20.32 154.9399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 20.32 157.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3mm_Pad"
+			(at 17.78 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 17.78 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "91ff3c96-a8e3-4fa8-9f20-a48577bc41b9")
+		)
+		(instances
+			(project "EVAL-SCS001V1"
+				(path "/cc1f831b-8f89-4c01-ad4b-13a86b2cf79d"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -11005,6 +11422,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 17.78 166.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cbe94cd3-d98a-41d0-853a-2c56831e1928")
+		(property "Reference" "H4"
+			(at 20.32 163.8299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 20.32 166.3699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3mm_Pad"
+			(at 17.78 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 17.78 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a6f58ddb-2668-4787-8a86-a553cfca86a0")
+		)
+		(instances
+			(project "EVAL-SCS001V1"
+				(path "/cc1f831b-8f89-4c01-ad4b-13a86b2cf79d"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 132.08 134.62 0)
 		(unit 1)
@@ -12754,6 +13250,85 @@
 			(project "EVAL-SCS001V1"
 				(path "/cc1f831b-8f89-4c01-ad4b-13a86b2cf79d"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 17.78 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "feaffbcb-ee36-4a5c-a17a-b6a853913366")
+		(property "Reference" "H1"
+			(at 20.32 135.8899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 20.32 138.4299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3mm_Pad"
+			(at 17.78 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 17.78 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "096121ce-5683-4af9-a458-94dd4b925510")
+		)
+		(instances
+			(project "EVAL-SCS001V1"
+				(path "/cc1f831b-8f89-4c01-ad4b-13a86b2cf79d"
+					(reference "H1")
 					(unit 1)
 				)
 			)
