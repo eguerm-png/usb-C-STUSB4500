@@ -7013,7 +7013,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf"
 			(at 144.78 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -7024,7 +7024,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 3.3K OHM 1% 1/10W 0603"
+		(property "Description" "RES SMD 1K OHM 1% 1/10W 0603"
 			(at 144.78 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -7178,7 +7178,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-3.30KHRCT-ND"
+		(property "DigiKey" "P1.00KHCT-ND"
 			(at 144.78 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -7189,7 +7189,7 @@
 				)
 			)
 		)
-		(property "MfgNo" "RC0603FR-073K3L"
+		(property "MfgNo" "ERJ-3EKF1001V"
 			(at 144.78 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -7809,7 +7809,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6482/3372_0603B104K101XD.pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
 			(at 210.82 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -7820,7 +7820,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP,SMD,0603,X7R,0.1UF,10%,100V"
+		(property "Description" "CAP CER 0.1UF 50V X7R 0603"
 			(at 210.82 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -7974,7 +7974,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "3372-0603B104K101XDTR-ND"
+		(property "DigiKey" "399-C0603C104K5RACTUCT-ND"
 			(at 210.82 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -7985,7 +7985,7 @@
 				)
 			)
 		)
-		(property "MfgNo" "0603B104K101XD"
+		(property "MfgNo" "C0603C104K5RACTU"
 			(at 210.82 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -8794,7 +8794,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 187.96 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8805,7 +8805,7 @@
 				)
 			)
 		)
-		(property "Description" "RES SMD 100K OHM 1% 1/10W 0603"
+		(property "Description" "RES 22K OHM 1% 1/10W 0603"
 			(at 187.96 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8959,7 +8959,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "541-100KHCT-ND"
+		(property "DigiKey" "311-22.0KHRCT-ND"
 			(at 187.96 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8970,7 +8970,7 @@
 				)
 			)
 		)
-		(property "MfgNo" "CRCW0603100KFKEA"
+		(property "MfgNo" "RC0603FR-0722KL"
 			(at 187.96 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -9363,7 +9363,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 234.95 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -9374,7 +9374,7 @@
 				)
 			)
 		)
-		(property "Description" "RES SMD 100K OHM 1% 1/10W 0603"
+		(property "Description" "RES 22K OHM 1% 1/10W 0603"
 			(at 234.95 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -9528,7 +9528,7 @@
 				)
 			)
 		)
-		(property "MfgNo" "CRCW0603100KFKEA"
+		(property "MfgNo" "RC0603FR-0722KL"
 			(at 234.95 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -9539,7 +9539,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "541-100KHCT-ND"
+		(property "DigiKey" "311-22.0KHRCT-ND"
 			(at 234.95 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -10454,7 +10454,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 224.79 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -10465,7 +10465,7 @@
 				)
 			)
 		)
-		(property "Description" "RES SMD 100K OHM 1% 1/10W 0603"
+		(property "Description" "RES 22K OHM 1% 1/10W 0603"
 			(at 224.79 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -10619,7 +10619,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "541-100KHCT-ND"
+		(property "DigiKey" "311-22.0KHRCT-ND"
 			(at 224.79 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -10630,7 +10630,7 @@
 				)
 			)
 		)
-		(property "MfgNo" "CRCW0603100KFKEA"
+		(property "MfgNo" "RC0603FR-0722KL"
 			(at 224.79 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -11876,7 +11876,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM188D72A105KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 171.45 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -11887,7 +11887,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 50V X7R 0603"
+		(property "Description" "CAP CER 1UF 100V X7T 0603"
 			(at 171.45 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -12041,7 +12041,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "399-C0603C104K5RACTUCT-ND"
+		(property "DigiKey" "490-GRM188D72A105KE01JCT-ND"
 			(at 171.45 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -12052,7 +12052,7 @@
 				)
 			)
 		)
-		(property "MfgNo" "C0603C104K5RACTU"
+		(property "MfgNo" "GRM188D72A105KE01J"
 			(at 171.45 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -12132,7 +12132,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM188D72A105KE01-01A-EN_PDF_CERAMICCAPACITORSMD"
 			(at 171.45 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -12143,7 +12143,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 50V X7R 0603"
+		(property "Description" "CAP CER 1UF 100V X7T 0603"
 			(at 171.45 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -12297,7 +12297,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "399-C0603C104K5RACTUCT-ND"
+		(property "DigiKey" "490-GRM188D72A105KE01JCT-ND"
 			(at 171.45 87.63 90)
 			(hide yes)
 			(show_name no)
@@ -12308,7 +12308,7 @@
 				)
 			)
 		)
-		(property "MfgNo" "C0603C104K5RACTU"
+		(property "MfgNo" "GRM188D72A105KE01J"
 			(at 171.45 87.63 90)
 			(hide yes)
 			(show_name no)
@@ -12927,7 +12927,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 			(at 187.96 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -12938,7 +12938,7 @@
 				)
 			)
 		)
-		(property "Description" "RES SMD 100K OHM 1% 1/10W 0603"
+		(property "Description" "RES SMD 100K OHM 1% 1/8W 0603"
 			(at 187.96 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -13092,7 +13092,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "CR0603-FX-1003ELFCT-ND"
+		(property "DigiKey" "541-100KHCT-ND"
 			(at 187.96 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -13103,7 +13103,7 @@
 				)
 			)
 		)
-		(property "MfgNo" "CR0603-FX-1003ELF"
+		(property "MfgNo" "CRCW0603100KFKEA"
 			(at 187.96 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -13185,7 +13185,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf"
 			(at 218.44 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -13196,7 +13196,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 3.3K OHM 1% 1/10W 0603"
+		(property "Description" "RES SMD 1K OHM 1% 1/10W 0603"
 			(at 218.44 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -13207,7 +13207,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "311-3.30KHRCT-ND"
+		(property "DigiKey" "P1.00KHCT-ND"
 			(at 218.44 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -13218,7 +13218,7 @@
 				)
 			)
 		)
-		(property "MfgNo" "RC0603FR-073K3L"
+		(property "MfgNo" "ERJ-3EKF1001V"
 			(at 218.44 66.04 0)
 			(hide yes)
 			(show_name no)
