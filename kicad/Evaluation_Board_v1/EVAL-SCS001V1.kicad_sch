@@ -12389,7 +12389,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1129_KPS_X7R"
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_midvoltage_en.pdf"
 			(at 29.21 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -12400,7 +12400,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 4.7UF 100V X7R 2220"
+		(property "Description" "CGA9N2X7R2A475K230KA"
 			(at 29.21 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -12554,7 +12554,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "399-10020-1-ND"
+		(property "DigiKey" "445-7940-1-ND"
 			(at 29.21 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -12565,7 +12565,7 @@
 				)
 			)
 		)
-		(property "MfgNo" "C2220C475M1R2C7186"
+		(property "MfgNo" "CGA9N2X7R2A475K230KA"
 			(at 29.21 86.36 0)
 			(hide yes)
 			(show_name no)
